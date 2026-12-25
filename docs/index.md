@@ -18,4 +18,4 @@ DerpFest v17 状态栏歌词补丁的使用与配置说明。
 - [下载最新版](https://github.com/guloi/xposed-lyricPatch/releases/latest)
 - [更新日志](https://github.com/guloi/xposed-lyricPatch/releases)
 - [CI 构建](https://github.com/guloi/xposed-lyricPatch/releases/tag/ci)
-- [主站](https://kusilk.de5.net/)
+- [主站](https://xposed-lyricpatch.kusilk.de5.net/)

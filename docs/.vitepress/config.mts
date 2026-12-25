@@ -14,7 +14,7 @@ export default defineConfig({
       { text: 'JSON 格式', link: '/json' },
       { text: '配置项', link: '/config' },
       { text: '动画与高亮', link: '/animations' },
-      { text: '主站', link: 'https://kusilk.de5.net/', target: '_self' }
+      { text: '主站', link: 'https://xposed-lyricpatch.kusilk.de5.net/', target: '_self' }
     ],
 
     sidebar: [
